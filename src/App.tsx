@@ -15,23 +15,21 @@ export default function App() {
     []
   );
 
-  // Keyboard: any arrow key -> next slide
+  // Keyboard: Right/Up -> next slide, Left/Down -> previous slide
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (
-        e.key === 'ArrowUp' ||
-        e.key === 'ArrowDown' ||
-        e.key === 'ArrowLeft' ||
-        e.key === 'ArrowRight'
-      ) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowUp') {
         e.preventDefault(); // avoid page scroll
         next();
+      } else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') {
+        e.preventDefault(); // avoid page scroll
+        prev();
       }
     };
 
     window.addEventListener('keydown', onKeyDown, { passive: false });
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [next]);
+  }, [next, prev]);
 
   return (
     <div>

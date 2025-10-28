@@ -17,17 +17,18 @@ export const s3 = {
     fontFamily: "'Nunito Sans', sans-serif",
     color: "#1f2937",
     display: "flex",
-    flexDirection: "column" as const,
+    alignItems: "flex-start",
+    justifyContent: "center",
     padding: "24px",
   },
 
   shell: {
+    width: "min(1100px, 95vw)",
     borderRadius: "16px",
     background: "#ffffff",
     border: "1px solid #e5e7eb",
-    boxShadow: "0 1px 2px rgba(0,0,0,0.06)",
+    boxShadow: "0 4px 18px rgba(0,0,0,0.06)",
     padding: "24px",
-    height: "100%",
   },
 
   title: {

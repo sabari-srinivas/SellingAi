@@ -10,10 +10,31 @@ export const tokens = {
 };
 
 export const layout = {
+  container: {
+    height: "100vh",
+    background: tokens.bg,
+    fontFamily: tokens.font,
+    color: "#1f2937",
+    display: "flex",
+    alignItems: "flex-start",
+    justifyContent: "center",
+    padding: "24px",
+  } as React.CSSProperties,
+
+  shell: {
+    width: "min(1100px, 95vw)",
+    borderRadius: 16,
+    background: "#ffffff",
+    border: "1px solid #e5e7eb",
+    boxShadow: "0 4px 18px rgba(0,0,0,0.06)",
+    padding: "24px",
+    minHeight: "80vh",
+  } as React.CSSProperties,
+
   // IMPORTANT: position: relative so absolute children (heading) anchor correctly
   canvas: {
     position: "relative",
-    height: "100vh",
+    height: "70vh",
     background: tokens.bg,
     fontFamily: tokens.font,
   } as React.CSSProperties,

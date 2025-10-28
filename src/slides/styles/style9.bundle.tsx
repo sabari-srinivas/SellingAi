@@ -16,23 +16,22 @@ export const s9 = {
 
   container: {
     height: "100vh",
-    width: "100%",
     background: "#ffffff",
     fontFamily: "'Nunito Sans', sans-serif",
     color: "#1f2937",
     display: "flex",
     alignItems: "flex-start",
     justifyContent: "center",
-    padding: "32px",
+    padding: "24px",
   } as React.CSSProperties,
 
   shell: {
-    width: "min(1200px, 96vw)",
+    width: "min(1100px, 95vw)",
     background: "#ffffff",
     border: "1px solid #e5e7eb",
     borderRadius: 16,
     boxShadow: "0 4px 18px rgba(0,0,0,0.06)",
-    padding: "28px",
+    padding: "24px",
   } as React.CSSProperties,
 
   header: {

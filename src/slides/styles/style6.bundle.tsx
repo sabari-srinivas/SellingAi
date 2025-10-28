@@ -23,12 +23,12 @@ export const s6 = {
   } as React.CSSProperties,
 
   shell: {
-    width: "min(1000px, 95vw)",
+    width: "min(1100px, 95vw)",
     borderRadius: 16,
     background: "#ffffff",
     border: "1px solid #e5e7eb",
     boxShadow: "0 4px 18px rgba(0,0,0,0.06)",
-    padding: "28px",
+    padding: "80px",
   } as React.CSSProperties,
 
   title: {

@@ -28,7 +28,7 @@ export const s5 = {
     background: "#ffffff",
     border: "1px solid #e5e7eb",
     boxShadow: "0 4px 18px rgba(0,0,0,0.06)",
-    padding: "24px",
+    padding: "90px",
   } as React.CSSProperties,
 
   title: {

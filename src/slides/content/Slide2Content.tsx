@@ -1,4 +1,4 @@
-import React, { useMemo } from "react";
+import { useMemo } from "react";
 import { ReactFlow, type Node } from "@xyflow/react";
 import "@xyflow/react/dist/style.css";
 import { layout, Banner } from "../styles/style2.bundle";
@@ -116,31 +116,35 @@ export default function Slide2Content() {
   const edges: never[] = []; // none (prevents handles)
 
   return (
-    <div style={layout.canvas}>
-      {/* Top-left heading */}
-      <div style={layout.titleTopLeft}>Making AI Real For Customers</div>
+    <div style={layout.container}>
+      <div style={layout.shell}>
+        <div style={layout.canvas}>
+          {/* Top-left heading */}
+          <div style={layout.titleTopLeft}>Making AI Real For Customers</div>
 
-      {/* Hard-disable any default handles (failsafe) */}
-      <style>{`
+          {/* Hard-disable any default handles (failsafe) */}
+          <style>{`
         .react-flow__handle { display: none !important; }
         .react-flow__attribution { display: none !important; }
       `}</style>
 
-      <ReactFlow
-        nodes={nodes}
-        edges={edges}
-        fitView
-        fitViewOptions={{ padding: 0.08 }}
-        nodesDraggable={false}
-        nodesConnectable={false}
-        elementsSelectable={false}
-        panOnDrag={false}
-        zoomOnScroll={false}
-        zoomOnPinch={false}
-        zoomOnDoubleClick={false}
-        proOptions={{ hideAttribution: true }}
-        style={{ background: "#fff" }}
-      />
+          <ReactFlow
+            nodes={nodes}
+            edges={edges}
+            fitView
+            fitViewOptions={{ padding: 0.08 }}
+            nodesDraggable={false}
+            nodesConnectable={false}
+            elementsSelectable={false}
+            panOnDrag={false}
+            zoomOnScroll={false}
+            zoomOnPinch={false}
+            zoomOnDoubleClick={false}
+            proOptions={{ hideAttribution: true }}
+            style={{ background: "#fff" }}
+          />
+        </div>
+      </div>
     </div>
   );
 }

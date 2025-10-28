@@ -15,23 +15,22 @@ export const s7 = {
 
   container: {
     height: "100vh",
-    width: "100%",
     background: "#ffffff",
     fontFamily: "'Nunito Sans', sans-serif",
     color: "#1f2937",
     display: "flex",
-    alignItems: "center",
+    alignItems: "flex-start",
     justifyContent: "center",
     padding: "24px",
   } as React.CSSProperties,
 
   shell: {
-    width: "min(1200px, 96vw)",
+    width: "min(1100px, 95vw)",
     borderRadius: 16,
     background: "#ffffff",
     border: "1px solid #e5e7eb",
     boxShadow: "0 4px 18px rgba(0,0,0,0.06)",
-    padding: "28px",
+    padding: "130px",
     display: "flex",
     flexDirection: "column" as const,
     alignItems: "center",
